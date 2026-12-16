@@ -5,5 +5,4 @@ CapteurHumidite::CapteurHumidite(const std::string& identifiant, double seuilAle
 }
 
 void CapteurHumidite::simulerMesure() {
-    // Rendu 1 : aucune mesure n'est encore simulée.
 }

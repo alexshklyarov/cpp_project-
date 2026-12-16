@@ -5,5 +5,4 @@ CapteurCO2::CapteurCO2(const std::string& identifiant, double seuilAlerte)
 }
 
 void CapteurCO2::simulerMesure() {
-    // Rendu 1 : aucune mesure n'est encore simulée.
 }

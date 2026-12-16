@@ -4,6 +4,7 @@
 #include "ReseauCapteurs.h"
 #include <string>
 
+//IA
 class Analyseur {
 private:
     const ReseauCapteurs& reseau;

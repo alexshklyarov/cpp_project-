@@ -15,6 +15,7 @@ protected:
     Capteur(const std::string& identifiant, const std::string& unite, double seuilAlerte);
     void enregistrerMesure(double valeur);
 
+//IA
 public:
     virtual ~Capteur();
 
